@@ -1,6 +1,6 @@
 # Project ALICE
 
-**A**daptive **L**ocal **I**nference and **C**yber-physical **E**xperts
+**A**daptive **L**ocal **I**nference and **C**ommand **E**nvironment
 
 **Project Page:** [szabomakes.com/projects/project-alice](https://szabomakes.com/projects/project-alice/)
 
