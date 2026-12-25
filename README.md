@@ -24,3 +24,9 @@
 - **[Done]** Orchestrated coding & GitHub workflow (`gh` CLI + Claude Code) integrated on the agent host
 - **[In Progress]** Expanding edge hardware bridges toward environmental sensing and everyday appliance control
 - **[Planned]** Local inference integration and full home/lab cyber-physical orchestration
+
+## Engineering Logs
+
+[![Engineering Log #1 — Bringing ALICE Online](media/engineering-log-1.jpg)](https://szabomakes.com/engineering-log-1-bringing-alice-online-at-szabomakes/)
+
+- **[Engineering Log #1: Bringing ALICE Online at SzaboMakes](https://szabomakes.com/engineering-log-1-bringing-alice-online-at-szabomakes/)** ([Markdown copy](docs/engineering-log-1.md))
