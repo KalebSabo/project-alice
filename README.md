@@ -16,8 +16,11 @@
 - **(Optional) Cloud Capability:** Capacity may be offloaded to the cloud, provided all communication follows PII-handling policy: sanitization, encryption, and anonymization.
 
 ## Current Status
-- **[Done]** Agent runtime (Hermes Agent) online with persistent memory and modular skills
-- **[Done]** Discord command interface and external-API notification hook
-- **[Done]** Scoped WordPress publishing workflow on SzaboMakes.com
-- **[In Progress]** Restricted MCP hardware bridge for Raspberry Pi & ESP32 OLED control over Tailscale
-- **[Planned]** Local inference integration, environmental monitoring, and everyday appliance control
+- **[Done]** Agent runtime (Hermes Agent) online with persistent memory, modular skills, and unprivileged OS isolation
+- **[Done]** Discord command interface (structured project/publishing channels) and out-of-band external-API notification hook
+- **[Done]** Zero-trust userspace Tailscale mesh connectivity and Taildrop file exchange
+- **[Done]** Restricted MCP hardware bridge (`medulla_oled`) verified end-to-end over Tailscale: Raspberry Pi edge gateway → ESP32 (MicroPython) → SSD1306 128×64 OLED (text & 1-bit `MONO_HLSB` bitmaps)
+- **[Done]** Scoped WordPress publishing workflow on SzaboMakes.com (project directory, drafts, white papers, and weekly automated engineering logs)
+- **[Done]** Orchestrated coding & GitHub workflow (`gh` CLI + Claude Code) integrated on the agent host
+- **[In Progress]** Expanding edge hardware bridges toward environmental sensing and everyday appliance control
+- **[Planned]** Local inference integration and full home/lab cyber-physical orchestration
