@@ -17,13 +17,13 @@
 
 ## Current Status
 - **[Done]** Agent runtime (Hermes Agent) online with persistent memory, modular skills, and unprivileged OS isolation
-- **[Done]** Discord command interface (structured project/publishing channels) and out-of-band external-API notification hook
-- **[Done]** Zero-trust userspace Tailscale mesh connectivity and Taildrop file exchange
-- **[Done]** Restricted MCP hardware bridge (`medulla_oled`) verified end-to-end over Tailscale: Raspberry Pi edge gateway → ESP32 (MicroPython) → SSD1306 128×64 OLED (text & 1-bit `MONO_HLSB` bitmaps)
-- **[Done]** Scoped WordPress publishing workflow on SzaboMakes.com (project directory, drafts, white papers, and weekly automated engineering logs)
-- **[Done]** Orchestrated coding & GitHub workflow (`gh` CLI + Claude Code) integrated on the agent host
-- **[In Progress]** Expanding edge hardware bridges toward environmental sensing and everyday appliance control
-- **[Planned]** Local inference integration and full home/lab cyber-physical orchestration
+- **[Done]** Discord command interface and out-of-band external-API notification hook
+- **[Done]** Zero-trust userspace Tailscale mesh connectivity across cloud and edge nodes
+- **[Done]** Restricted MCP hardware bridge verified over Tailscale: Raspberry Pi gateway controlling an ESP32 OLED display (text & graphics)
+- **[Done]** Scoped WordPress publishing workflow on SzaboMakes.com (project pages, drafts, and automated engineering logs)
+- **[Done]** Integrated GitHub workflow (`gh` CLI) for repo-backed development
+- **[In Progress]** Wearable wireless camera node (ESP-IDF firmware + MCP bridge) and backpack gateway audio integration
+- **[Planned]** Environmental sensing, everyday appliance control, and local inference integration
 
 ## Engineering Logs
 
