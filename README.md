@@ -25,6 +25,13 @@
 - **[In Progress]** Wearable wireless camera node (ESP-IDF firmware + MCP bridge) and backpack gateway audio integration
 - **[Planned]** Environmental sensing, everyday appliance control, and local inference integration
 
+## Hardware BOM (Simplified)
+- **Edge Gateway:** Raspberry Pi (Ubuntu Server) — runs Tailscale, restricted MCP bridges, and local voice TTS/STT
+- **Wearable Camera Node:** Seeed Studio XIAO ESP32S3 Sense — untethered Wi-Fi camera for on-demand snapshots
+- **Status Display Node:** ESP32 microcontroller + 0.96" I2C OLED display — USB-tethered text & pixel-art status screen
+- **Audio Interface:** Bluetooth wireless earbuds (e.g., Sony WF-C510) — paired to the Pi gateway for mic input & spoken replies
+- **Power & Connectivity:** USB-C power bank, mobile hotspot / Wi-Fi, and USB data cables
+
 ## Engineering Logs
 
 [![Engineering Log #1 — Bringing ALICE Online](media/engineering-log-1.jpg)](https://szabomakes.com/engineering-log-1-bringing-alice-online-at-szabomakes/)
