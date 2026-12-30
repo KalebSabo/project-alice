@@ -4,6 +4,14 @@
 
 **Project Page:** [szabomakes.com/projects/project-alice](https://szabomakes.com/projects/project-alice/)
 
+## Executive Summary
+**Project ALICE** is a private, security-bounded personal AI system that connects an autonomous software agent to physical edge hardware over an encrypted Tailscale network.
+
+**What it's used for:**
+- **Hands-free wearable assistance:** Ask questions via Bluetooth earbuds and capture on-demand snapshots from a wearable camera for real-time visual help.
+- **Physical status & alerts:** Push text and graphics to local ESP32 OLED displays.
+- **Lab & site operations:** Draft logs, manage GitHub repos, and run scheduled automation.
+
 ## Overview
 - Project ALICE is a local-first, security-conscious network architecture that connects edge devices, local compute, and optional cloud services.
 
