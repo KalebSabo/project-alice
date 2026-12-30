@@ -35,6 +35,7 @@ PIPER_MODEL = os.environ.get("PIPER_MODEL", str(Path.home() / "alice-audio/voice
 WHISPER_MODEL = os.environ.get("WHISPER_MODEL", "tiny.en")
 XDG_RUNTIME_DIR = os.environ.get("XDG_RUNTIME_DIR", f"/run/user/{os.getuid()}")
 LISTENING_WAV = Path(os.environ.get("LISTENING_WAV", str(Path.home() / "alice-audio/listening.wav")))
+THANK_YOU_WAV = Path(os.environ.get("THANK_YOU_WAV", str(Path.home() / "alice-audio/thank_you.wav")))
 BUTTON_LISTEN_SECONDS = int(os.environ.get("BUTTON_LISTEN_SECONDS", "5"))
 
 if not MCP_TOKEN:
@@ -178,6 +179,11 @@ async def _record_and_transcribe(seconds: int = 5) -> dict:
                     p_rec.kill()
 
             await _run_pactl("set-card-profile", card, "a2dp-sink")
+            if THANK_YOU_WAV.exists():
+                await asyncio.sleep(0.3)
+                sink_after = await _find_bluez_sink()
+                if sink_after:
+                    await _play_wav(sink_after, str(THANK_YOU_WAV))
 
             def _transcribe() -> tuple[str, float]:
                 with wave.open(rec_wav, "rb") as wf:
