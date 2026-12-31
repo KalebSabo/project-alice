@@ -26,7 +26,7 @@ In light of the [Dec. 30, 2026 USG Joint Statement on Post-Quantum Cryptography]
 - **[Done]** Scoped WordPress publishing workflow on SzaboMakes.com (project pages, drafts, and automated engineering logs)
 - **[Done]** Integrated GitHub workflow (`gh` CLI) for repo-backed development
 - **[In Progress]** Wearable wireless camera node (ESP-IDF firmware + MCP bridge) and backpack gateway audio integration
-- **[Planned]** Environmental sensing, everyday appliance control, and local inference integration
+- **[Planned]** Environmental sensing, everyday appliance control, local inference integration, and Post-Quantum Cryptography (PQC) migration (hybrid PQC TLS/SSH & NIST/CNSA 2.0 readiness)
 
 ## Hardware BOM (Simplified)
 - **Edge Gateway:** Raspberry Pi (Ubuntu Server) — runs Tailscale, restricted MCP bridges, and local voice TTS/STT
