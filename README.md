@@ -12,14 +12,6 @@
 - **Physical status & alerts:** Push text and graphics to local ESP32 OLED displays.
 - **Lab & site operations:** Draft logs, manage GitHub repos, and run scheduled automation.
 
-## Key Architectural & Design Pillars
-- **Networked Infrastructure:** Developing a networked architecture where a single operator can move between any environment with continuous local, personal AI/SI oversight to augment their capabilities.
-- **Cyber/Physical Capability:** Capabilities span both online (digital) and physical domains.
-- **Cyber-Physical Systems:** Pre-defined algorithms and control logic ensure critical decisions—especially those with physical consequences—execute exactly as planned using hardened code.
-- **Physical AI/SI:** Where prediction, pattern sensing, and strategic oversight are needed for the operator, AI/SI can suggest and request approval to implement physical or cyber actions.
-- **Security:** Treat the entire network infrastructure as Personally Identifiable Information (PII) and protect it as such.
-- **(Optional) Cloud Capability:** Capacity may be offloaded to the cloud, provided all communication follows PII-handling policy: sanitization, encryption, and anonymization.
-
 ## Post-Quantum Cryptography (PQC) Readiness
 In light of the [Dec. 30, 2026 USG Joint Statement on Post-Quantum Cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/) warning of risks to traditional public-key cryptography from frontier AI/SI and quantum advances, Project ALICE tracks PQC migration as a core security priority:
 - **Hybrid PQC Transport:** Prioritize hybrid PQC key exchange (`X25519MLKEM768` for TLS 1.3, `mlkem768x25519-sha256` / `sntrup761x25519-sha512` for OpenSSH) as upstream stacks ship them, aligned with NIST/CNSA 2.0 guidance.
