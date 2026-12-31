@@ -23,6 +23,12 @@
 - **Security:** Treat the entire network infrastructure as Personally Identifiable Information (PII) and protect it as such.
 - **(Optional) Cloud Capability:** Capacity may be offloaded to the cloud, provided all communication follows PII-handling policy: sanitization, encryption, and anonymization.
 
+## Post-Quantum Cryptography (PQC) Readiness
+In light of the [Dec. 30, 2026 USG Joint Statement on Post-Quantum Cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/) warning of risks to traditional public-key cryptography from frontier AI/SI and quantum advances, Project ALICE tracks PQC migration as a core security priority:
+- **Hybrid PQC Transport:** Prioritize hybrid PQC key exchange (`X25519MLKEM768` for TLS 1.3, `mlkem768x25519-sha256` / `sntrup761x25519-sha512` for OpenSSH) as upstream stacks ship them, aligned with NIST/CNSA 2.0 guidance.
+- **High-Entropy Symmetric Edge Auth:** Keep edge MCP bridges and ESP32 endpoints protected with rotatable 256-bit symmetric Bearer tokens inside private overlay networks.
+- **Full Threat Model & Audit:** See [docs/post-quantum-readiness.md](docs/post-quantum-readiness.md).
+
 ## Current Status
 - **[Done]** Agent runtime (Hermes Agent) online with persistent memory, modular skills, and unprivileged OS isolation
 - **[Done]** Discord command interface and out-of-band external-API notification hook
